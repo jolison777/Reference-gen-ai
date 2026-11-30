@@ -1,0 +1,146 @@
+fixed size : 200
+paragraph based : paragraph wise it will split
+overlap: 10 token
+chuk1 :    last 10 tokens
+chunk 2 : first 10 tokens
+
+semantic chunking:
+it will break large piece fo text intio smaller one based on meaning: ,,
+
+
+AI : chunk1
+
+neighboring sentence :
+
+ai is changing the world,  python is a programming language, it is used in ml
+
+ml is part of ai, it helps computer learn patterns ...
+
+
+pyhton : chunk2
+
+cosine similarity
+
+
+ai is changing the world
+
+sentence 1 [0.9,0.8,0.7,..]
+
+sentence 2: [0.8,0.9,0.7,..]
+
+split it to another chunk:
+sentence 3 [0.2,0.3,0.6]
+
+
+
+dl?neural network :  : chunk3 :
+
+semantic chunking with overlap:
+
+500 -800
+
+80 tokens overlap :
+with 10% overlap ..
+
+
+
+
+my account is blocked. i need to submit KYC documents.
+my account is blocked. i need to submit KYC documents.
+my account is blocked. i need to submit KYC documents.
+
+6,384
+
+[
+my account is blocked. 0
+blocked. i need to submit KYC documents. 1
+my account is blocked.
+i need to submit KYC documents.
+my account is blocked.
+i need to submit KYC documents.
+]
+
+
+
+iter    prev sent      curr sent
+1 sent 1 sent2
+2 sent2 sent3
+3   sent 3 sent4
+
+
+text.strip() -- it will remove unnecessary whitespace at the beginning and end ...
+
+re.split -- spit the text , inside the given pattetn
+
+
+input documsnt
+chunking
+embedding
+vector db
+user question,
+query embeddig
+similarity search
+prompt
+llm ans generate
+final answer :
+
+
+
+
+
+0  
+chunk_siz = 200
+
+
+index: 0 to 199 , first chunk
+
+
+start = end - overlap
+ 200 - 50 =150
+
+150 as 0 in chunk 2
+till 199 chunk 2 will be added ,
+
+
+
+shape
+4,384 :
+0,1
+
+shape[1] =  384
+
+
+indexflatL2: it will do exact similarity search :
+
+we r creating continuous loop, user can ask multipl eqns
+
+
+Ask Question (type exit to stop): what is banking?
+
+
+generate ans here
+
+Ask Question (type exit to stop): what is insurance?
+
+generate ans
+
+
+
+Ask Question (type exit to stop):  exit
+
+
+top 3 relevant chunks rteiveing from vectorDB faiss
+
+
+
+
+
+similarity  currchunksize output
+0.85 1 add to exiting chunk
+0.78 2 existing add
+0.45 3 create a new chunk
+
+
+
+semantic chunking :   group sntenxce based on meaning
+with overlap: copy the last sentence of prev chunk into next chunk to maintain the context ...
