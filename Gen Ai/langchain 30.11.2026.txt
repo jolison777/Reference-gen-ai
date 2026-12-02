@@ -1,0 +1,87 @@
+langchain:
+open src framework..
+
+app development:
+
+
+it is an llm,
+
+user will qustions, embedding, vector, similary search, document retirveal ..
+
+
+langgraph:
+-------------------------
+open src framework, multi agent applications ...
+
+
+
+conditional basis implementation:
+----------------------
+
+account A --
+5000 transfer --account B..
+
+manual process:
+
+
+NODE: a worker that does a particular job ...
+check_balance -- agent
+validate_account -- agent , hitl workflow.. 2 days.. wait/pending ..
+trsnafer_money -- agent
+send_notification --agent
+
+7 steps..
+1 to 4 successful:
+
+5th step crash ..
+
+5th step: 4th step, checkpointer , success state i'm saving..
+
+1st step,  
+
+
+
+edge:
+edge connects one node to another..
+
+it informs langgrah which task should execute after the current task:
+
+
+1. checking the bank balance, go to receive account validation
+2. receive account validation, go ot money transfer
+3. money transfer,  go to notification..  
+
+
+
+75000 -- HITL : human in the loop ..
+loan : manager approve, human ..
+
+
+conditional edge:
+-------------------------------------
+
+2000,
+send 5000
+
+
+decision:
+
+if bal is sufficient: contuinue transfer
+if it si not sufficient: show insifficinet balance notification..
+
+
+
+stategraph:  
+completet workflow buildr/ history
+
+check_balance -- agent
+validate_account -- agent , hitl workflow.. 2 days.. wait/pending ..
+trsnafer_money  -- agent
+send_notification --agent
+
+
+
+
+check_bal agent completed.
+validate-account agent completed
+trans_mon complted

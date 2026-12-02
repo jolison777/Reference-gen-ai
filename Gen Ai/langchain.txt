@@ -1,0 +1,135 @@
+langchain:
+
+langgraph:
+open src framework,
+multi agent application:
+
+agent: we can do multiple task
+action + take decision
+
+a function, that perform one particular task
+
+
+verify_cust
+check_bal        
+transfer_money   , reject the tranasaction
+sent_notification
+
+
+
+edge:
+-------------
+
+it connects one node to another node ..
+
+
+conditional edge:
+---------------------------
+makes a decision basd ont he condition..
+
+
+shared state:
+-----------------------
+
+each agent will perform diff task...
+ 7 agents:
+
+shared state:
+
+all agents will have access tothis shared state:
+2
+
+notebook:
+
+
+sequential ...
+
+
+parallel..
+
+
+
+
+
+
+
+
+
+
+
+
+
+human in the loop:
+it requires human approval:
+
+1 cr to some account: hitl chain:
+
+
+
+
+
+knowledge or intelligent:
+
+agent is intelligent :
+
+
+india  -  Uk tour :
+
+cost
+climatic condition
+flight ticket -- agent 1
+accommodation -- agent 2
+places to visit -- agent 3
+food and other miscellaneous - agent 4
+
+Gt holidays:
+
+3 nights, 4 days - Uk
+from date to date
+cost?
+
+
+manager :
+
+flight ticket -- agent 1
+accommodation -- agent 2
+places to visit -- agent 3
+food and other miscellaneous - agent 4
+
+multi agent workflow:
+
+supervisor agent:
+
+infinite loop:
+2 ,
+
+
+Ai architect:
+
+ 12 agents:
+
+agent1:
+
+
+agnet2:
+
+
+conftion rouing :
+
+
+
+retyr
+
+
+
+1st search,
+it is ging the context: 0.3
+
+0.85
+
+
+
+
+
+
+node: it will do one particular task
